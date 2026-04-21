@@ -1,41 +1,5 @@
-<!--
-**Aytsuu/Aytsuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Paolo 👋 — a full-stack developer and SWE intern with hands-on experience building web applications, i primarily use react (NextJS) and python (FastAPI, Django, AI/ML). My expertise spans full stack development — from backend logic and relational databases to clean APIs and intuitive user interfaces. I also work with system architecture (structured monolithic, monorepo), cloud computing, CI/CD pipelines, and AI agent. I value clean architecture, maintainable code and continuously explore new technologies and best practices to improve my work and stay current in a fast-evolving tech landscape. 
 
-Here are some ideas to get you started:
+Right now, I'm focused on building AI applications — designing systems that integrate large language models, agentic workflows, and real-world software to solve meaningful problems. I'm always open to conversations about AI, Agentic Engineering, Project Management, DevOps, or just software development in general.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                      CRITICAL ERROR                          ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  Code       │  ERR_FATAL_001                                 ║
-║  Severity   │  ██████████  CRITICAL                          ║
-║  Status     │  PROCESS TERMINATED                            ║
-║  Timestamp  │  2026-02-28 · 12:00:00 UTC                     ║
-║                                                              ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║  Message    │  A fatal exception has occurred and the        ║
-║             │  process could not be recovered.               ║
-║                                                              ║
-║  Cause      │  Unhandled exception in core module            ║
-║  Module     │  /src/core/runtime.js · line 42                ║
-║                                                              ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║    This error is unrecoverable. Do not ignore.               ║
-║     See the documentation for further assistance.            ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-> ⚠️ **Warning:** This profile may be experiencing critical errors. [Click here to investigate.](https://aytsuu.github.io/html-for-readme)
+Prepare a table and seats — let's talk business. ☕ Reach me on [LinkedIn](https://www.linkedin.com/in/paoloaraneta/), [Email](mailto:paoloaraneta008@gmail.com), or [Discord](https://discordapp.com/users/853528164257103882) (aytsuu_).
